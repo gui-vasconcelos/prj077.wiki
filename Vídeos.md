@@ -1,6 +1,6 @@
 Aqui estão listados os vídeos de aulas gravadas em outras edições da disciplina que podem servir de suporte ao aprendizado. 
 
-## Introdutórias
+## Introdutórios
 * Introdução à topografia - https://www.youtube.com/watch?v=ihbHwnkj77k&feature=youtu.be
 * Introdução às Estruturas - https://www.youtube.com/watch?v=cAkXdSkzspc&feature=youtu.be
 * Desenho Técnico - https://www.youtube.com/watch?v=eeEviNlIDbQ&feature=youtu.be
